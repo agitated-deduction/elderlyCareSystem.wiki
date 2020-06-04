@@ -3,7 +3,7 @@
 
 ## 개인별 일정
 [agitd](https://github.com/agitated-deduction/elderlyCareSystem/blob/master/web/project_plan_agitd.md) <br>
-[chj](https://github.com/agitated-deduction/elderlyCareSystem/blob/master/chj/pjt_plan_chj.txt) <br>
+[chj](https://github.com/agitated-deduction/elderlyCareSystem/blob/master/chj/pjt_plan_chj.md) <br>
 [cm](https://github.com/agitated-deduction/elderlyCareSystem/blob/master/cm/project_plan_cm.txt)<br>
 [pjh](https://github.com/agitated-deduction/elderlyCareSystem/blob/master/pjh/pjt_plan_pjh.txt)<br>
 
