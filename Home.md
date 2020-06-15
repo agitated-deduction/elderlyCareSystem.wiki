@@ -23,6 +23,7 @@ git checkout -b <brch_chj>
 git add .
 git commit -m 'plan'
 git remote add origin https://github.com/agitated-deduction/elderlyCareSystem.git
+git pull  
 git push --set-upstream origin brch_chj
 ```
 
