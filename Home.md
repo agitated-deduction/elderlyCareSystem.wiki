@@ -1,5 +1,5 @@
 ## 프로젝트 명
-
+독거노인, 치매환자를 위한 모니터링 시스템
 
 ## 개인별 일정
 [agitd](https://github.com/agitated-deduction/elderlyCareSystem/blob/master/web/project_plan_agitd.md) <br>
